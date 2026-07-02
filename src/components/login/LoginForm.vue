@@ -7,13 +7,15 @@ const password = ref('')
 
 <template>
   <div class="flex min-h-screen items-center justify-center bg-slate-50 px-4 py-12">
-    <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+    <div
+      class="flex flex-col gap-3 w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm"
+    >
       <div class="mb-8 text-center">
         <h1 class="text-2xl font-semibold text-slate-900">Welcome back</h1>
         <p class="mt-2 text-sm text-slate-600">Sign in to continue to your account</p>
       </div>
 
-      <form class="space-y-5">
+      <form class="flex flex-col gap-3 space-y-5">
         <div>
           <label for="username" class="mb-2 block text-sm font-medium text-slate-700"
             >Username</label
@@ -50,7 +52,7 @@ const password = ref('')
 
       <div class="mt-6 text-center text-sm text-slate-500">
         <span>Don’t have an account?</span>
-        <a href="#" class="ml-1 font-medium text-sky-600 hover:text-sky-700">Sign up</a>
+        <a href="/signup" class="ml-1 font-medium text-sky-600 hover:text-sky-700">Sign up</a>
       </div>
     </div>
   </div>
